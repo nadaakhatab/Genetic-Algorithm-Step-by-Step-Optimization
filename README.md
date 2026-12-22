@@ -49,18 +49,3 @@ The algorithm stops after Iteration 3 because the best fitness remains **63**, s
 \[
 f(30) = 2(30) + 3 = 63
 \]
-
-Although the theoretical maximum fitness is 65, this particular run reaches 63 and stops because there is no further improvement.
-
-## Implementation Notes
-
-The parent selections, crossover points, and mutation positions are fixed to reproduce the exercise calculations consistently. This makes the implementation easier to follow and compare with the lecture.
-
-## Technologies
-
-- Python
-- Jupyter Notebook
-
-## Usage
-
-Open `Genetic_Algorithm_Step_by_Step_Optimization.ipynb` in Jupyter Notebook or JupyterLab and run the cells in order.
